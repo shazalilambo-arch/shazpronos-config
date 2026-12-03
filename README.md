@@ -1,2 +1,1 @@
-# shazpronos-config
-Configuration distante de l'application ShazPronos
+# shazpronos-config — Configuration distante de l'application ShazPronos (adresses des serveurs). Lu par l'application ; ne contient aucun secret.
